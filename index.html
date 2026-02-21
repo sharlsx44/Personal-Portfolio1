@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charles Joseph | Portfolio</title>
+
+    
+    <link rel="stylesheet" href="style.css">
+
+    <link href="https://fonts.googleapis.com/css2?family=Rajdhani:wght@400;600;700&family=Poppins:wght@300;400;500&display=swap" rel="stylesheet">
+  
+    <script src="https://kit.fontawesome.com/041a7c44bc.js" crossorigin="anonymous"></script>
+</head>
+<body>
+
+   
+    <div id="header">
+        <div class="container">
+
+         
+            <nav>
+                <img src="assests/logo.png" class="logo" alt="Logo">
+                <ul>
+                    <li><a href="#about">About Me</a></li>
+                    <li><a href="#about">Skills</a></li>
+                    <li><a href="#interests">Interests</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+            </nav>
+
+         
+            <div class="header-text">
+                <p class="hero-tag">&#9632; Computer Science Student</p>
+                <h1>HI, I'm <span>Charles Joseph A. Grefalda</span><br>from CCDI</h1>
+                <a href="#about" class="btn">View About Me</a>
+            </div>
+
+        </div>
+    </div>
+
+    
+    <div id="about">
+        <div class="container">
+            <div class="row">
+
+            
+                <div class="about-col-1">
+                    <img src="assests/me.jpg" alt="Charles Joseph">
+                </div>
+
+           
+                <div class="about-col-2">
+                    <h1 class="sub-title">About Me</h1>
+                    <p>Hi I'm Charles Joseph A. Grefalda, a Computer Science student at CCDI Sorsogon. I chose to be in a tech related program because of my curiosity about computers and also I love playing video games. In my current year I'm interested in creating websites and discovering different tech fields so I can find what is suitable for my skills and interest. My hobby is going to the gym and attending martial arts training like kickboxing and MMA. I'm also open for any collaboration on learning new tools and discovering new things about technology and AI.</p>
+
+             
+                    <div class="tab-titles">
+                        <p class="tab-links active-link" onclick="opentab('skills')">Skills</p>
+                        <p class="tab-links" onclick="opentab('experience')">Experience</p>
+                        <p class="tab-links" onclick="opentab('education')">Education</p>
+                    </div>
+
+               
+                    <div class="tab-contents active-tab" id="skills">
+                        <ul>
+                            <li><span>&#9656; Collaborative Teamwork</span></li>
+                            <li><span>&#9656; Active Listening & Communication</span></li>
+                            <li><span>&#9656; Adaptability</span></li>
+                        </ul>
+                    </div>
+
+                   
+                    <div class="tab-contents" id="experience">
+                        <ul>
+                            <li><span>&#9656; Front End Development</span></li>
+                            <li><span>&#9656; C++ Experience</span></li>
+                            <li><span>&#9656; Database SQL Experience</span></li>
+                        </ul>
+                    </div>
+
+                 
+                    <div class="tab-contents" id="education">
+                        <ul>
+                            <li><span>&#9656; B.S. Candidate, Computer Science 2023 - 2027</span></li>
+                            <li><span>&#9656; 2023-2024 ICT Graduate at Sorsogon National Highschool</span></li>
+                        </ul>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </div>
+
+  
+    <div id="interests">
+        <div class="container">
+            <h1 class="sub-title">Interests</h1>
+            <div class="interests-list">
+
+             
+                <div class="interest-card">
+                    <i class="fa-solid fa-dice"></i>
+                    <h2>Gaming</h2>
+                    <p>Gaming is where my passion for technology meets creativity. It's a constant reminder that with the right logic and a bit of creativity, you can build entire worlds from scratch.</p>
+                </div>
+
+               
+                <div class="interest-card">
+                    <i class="fa-solid fa-heart"></i>
+                    <h2>Physical Activity</h2>
+                    <p>Engaging in physical activities is one of my favorite things to do because it keeps me healthy and active, and lets me meet people who share the same interests.</p>
+                </div>
+
+            
+                <div class="interest-card">
+                    <i class="fa-brands fa-apple"></i>
+                    <h2>Technology</h2>
+                    <p>Technology never disappoints me because it's all about innovation and creating new things. I'm so curious how our digital world works and how it evolves over time.</p>
+                </div>
+
+            </div>
+        </div>
+    </div>
+
+  
+    <div id="contact">
+        <div class="container">
+            <h1 class="sub-title">Contact Me</h1>
+            <p class="contact-sub">Got a project, collab, or just want to say hi? Reach out!</p>
+            <div class="contact-links">
+                <a href="charlesaurelio74@gmail.com" class="contact-btn">
+                    <i class="fa-solid fa-envelope"></i> Send Email
+                </a>
+                <a href="#" class="contact-btn">
+                    <i class="fa-brands fa-facebook"></i> Facebook
+                </a>
+                <a href="#" class="contact-btn">
+                    <i class="fa-brands fa-instagram"></i> Instagram
+                </a>
+            </div>
+        </div>
+    </div>
+
+  
+    <footer>
+        <p>&copy; 2026 Charles Joseph A. Grefalda.</p>
+    </footer>
+
+    
+    <script>
+    
+        var tablinks = document.getElementsByClassName("tab-links");
+        var tabcontents = document.getElementsByClassName("tab-contents");
+
+      
+        function opentab(tabname) {
+           
+            for (var tablink of tablinks) {
+                tablink.classList.remove("active-link");
+            }
+        
+            for (var tabcontent of tabcontents) {
+                tabcontent.classList.remove("active-tab");
+            }
+            
+            event.currentTarget.classList.add("active-link");
+         
+            document.getElementById(tabname).classList.add("active-tab");
+        }
+    </script>
+
+</body>
+</html>
